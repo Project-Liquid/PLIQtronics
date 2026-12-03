@@ -1,6 +1,8 @@
 #include "loadCell.h"
 #include "loadCell.h"
 
+#include <Arduino_FreeRTOS.h>
+
 LoadCell::LoadCell(int gain, int cal) {
   this->gain = gain;
   this->cal = cal;

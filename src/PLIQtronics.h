@@ -16,3 +16,5 @@
 #include "thermocoupler/thermocouple.h"
 #include "thrustCell/thrustCell.h"
 #include "transducer/transducer.h"
+
+#include "FREErtos/freertos.h"

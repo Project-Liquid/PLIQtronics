@@ -8,8 +8,6 @@
 // 300-399      timeout/runtime error
 // 400-499      user input error
 
-#include <locale>
-#include <pthread.h>
 class Status{
     private:
         int statuscode;

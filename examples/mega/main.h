@@ -1,17 +1,7 @@
 #ifndef MAIN_H
 #define MAIN_H
 
-#include "transducer.h"
-#include "relay.h"
-#include "mbv.h"
-#include "loadCell.h"
-#include "thermocouple.h"
-#include "heater.h"
-#include "thrustCell.h"
-#include "serial.h"
-#include "redline.h"
-#include "procedures.h"
-#include "cmdBuffer.h"
+#include "PLIQtronics.h"
 
 // Used for chamber thermocouple, not yet implemented
 //#include "ADS1118.h"
@@ -26,7 +16,7 @@
 #define NITROUS_UPSTREAM_PIN    10
 #define NITROUS_DOWNSTREAM_PIN  11
 #define REROUTE_PT_PIN          A8
-#define CHAMBER_PT_PIN          A13  
+#define CHAMBER_PT_PIN          A13
 
 #define ETHANE_RUN_PIN   36
 #define ETHANE_VENT_PIN  35
@@ -100,7 +90,7 @@
 //========================GLOBAL VARIABLES========================//
 // Run Control
 extern bool print_data; // Will always be true
-extern unsigned long start_time; 
+extern unsigned long start_time;
 
 /**
  * Maximum miliseconds of runtime.

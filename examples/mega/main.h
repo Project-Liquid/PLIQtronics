@@ -3,12 +3,6 @@
 
 #include "PLIQtronics.h"
 
-// Blink LED every 500ms, read sensor every 2 seconds
-Task taskBlink(500, TASK_FOREVER, &blinkLED);
-void blinkLED() {
-    digitalWrite(LED_BUILTIN, !digitalRead(LED_BUILTIN));
-}
-
 // Used for chamber thermocouple, not yet implemented
 //#include "ADS1118.h"
 //#include <SPI.h>

@@ -14,6 +14,7 @@ class Status{
     public:
         void setStatus(int status);
         int  getStatus();
+        void printStatusln(Stream& serial);
         void printStatus(Stream& serial);
 };
 

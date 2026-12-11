@@ -2,9 +2,6 @@
 #define MAIN_H
 
 #include "PLIQtronics.h"
-#include <TaskScheduler.h>
-
-Scheduler runner;
 
 // Blink LED every 500ms, read sensor every 2 seconds
 Task taskBlink(500, TASK_FOREVER, &blinkLED);
